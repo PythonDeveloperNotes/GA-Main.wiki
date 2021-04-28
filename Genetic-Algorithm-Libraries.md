@@ -1,3 +1,7 @@
+1. Pyevolve
+2. pycuda
+3. DEAP by using SCOOP (which basically allows you to distribute a map operation over muliple cores/ compute nodes via MPI).
+
 ## References:
 
 1. https://pypi.org/project/geneticalgorithm/
